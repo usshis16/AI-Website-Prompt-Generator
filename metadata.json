@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Website Prompt Generator-19-11-25",
+  "description": "An advanced tool that uses the Gemini API to analyze PDF documents and user inputs to generate detailed, customizable prompts for creating websites and landing pages. It includes features like AI-powered suggestions, project type selection, and marketing funnel integration.",
+  "requestFramePermissions": []
+}
